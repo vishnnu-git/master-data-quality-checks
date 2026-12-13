@@ -1,0 +1,12 @@
+customer_id,customer_name,channel,region,parent_customer,vat_id
+C001,Hyper One,Hypermarket,Malopolskie,Hyper One,PL5231494220
+C002,Daily Mart,Supermarket,Wielkopolskie,Daily Mart,PL4721519026
+C003,PharmaPlus,Pharmacy,,PharmaPlus,PL6488854841
+C004,Corner Shop Co,Traditional Trade,Malopolskie,Corner Shop Co,PL5993561321
+C005,eShop Health,E-commerce,Malopolskie,eShop Health,PL3783290795
+C006,Hyper One Store 1,Supermarket,Slaskie,Hyper One,PL3727210979
+C007,Hyper One Store 2,Supermarket,Slaskie,Hyper One,PL4131575764
+C008,Daily Mart Store 1,Supermarket,Wielkopolskie,Daily Mart,PL7280359794
+C009,Daily Mart Store 2,Supermarket,Malopolskie,Daily Mart,PL4721519026
+C010,PharmaPlus Store 1,Pharmacy ,Malopolskie,PharmaPlus,PL4332894265
+C011,PharmaPlus Store 2,Supermarket,Wielkopolskie,Hyper 1,PL4529615275

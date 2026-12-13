@@ -1,0 +1,33 @@
+sku_id,ean,sku_name,brand,subcategory,category,status,launch_date
+SKU0001,5900000000007,BrightDent Toothpaste 75 ml,BrightDent,Toothpaste,Oral Care,Active,2023-08-17
+SKU0002,5900000000014,BrightDent Toothpaste 50 ml,BrightDent,Toothpaste,Oral Care,Active,2023-05-23
+SKU0003,5900000000021,BrightDent Toothpaste 30 tabs,BrightDent,Toothpaste,Oral Care,Active,2025-01-24
+SKU0004,,BrightDent Toothpaste 100 ml,BrightDent,Toothpaste,Oral Care,Active,2023-04-15
+SKU0005,5900000000035,BrightDent Toothpaste 1 pc,BrightDent,Toothpaste,Oral Care,Active,2024-11-23
+SKU0006,5900000000042,GumShield Toothpaste 75 ml,GumShield,Toothpaste,Oral Care,Active,2023-04-06
+SKU0007,5900000000049,GumShield Toothpaste 24 pcs,GumShield,Toothpaste,Oral Care,Active,2023-08-12
+SKU0008,5900000000056,GumShield Toothpaste 12 pcs,GumShield,Toothpaste,Vitamins,Active,2023-08-27
+SKU0009,5900000000063,GumShield Toothpaste 50 ml,GumShield,Toothpaste,Oral Care,Active,2024-06-01
+SKU0010,5900000000070,GumShield Toothpaste 60 tabs,GumShield,Toothpaste,Oral Care,Active,2024-09-08
+SKU0011,5900000000077,BrightDent Toothbrush 12 pcs,BrightDent,Toothbrush,Oral Care,Active,2024-12-19
+SKU0012,5900000000084,BrightDent Toothbrush 30 tabs,BrightDent,Toothbrush,Oral Care,Active,2024-07-12
+SKU0013,5900000000091,BrightDent Toothbrush 60 tabs,brightdent,Toothbrush,Oral Care,Active,2024-03-05
+SKU0014,5900000000098,Calmex Tablets 1 pc,Calmex,Tablets,Pain Relief,Active,2025-04-08
+SKU0015,5900000000105,Calmex Tablets 24 pcs,Calmex,Tablets,Pain Relief,Active,2025-06-09
+SKU0016,5900000000119,Calmex Tablets 100 ml,Calmex,Tablets,Pain Relief,Active,2023-01-07
+SKU0017,5900000000119,Calmex Gel 60 tabs,Calmex,Gel,Pain Relief,Active,2023-06-09
+SKU0018,5900000000126,Calmex Gel 100 ml,Calmex,Gel,Pain Relief,Active,2023-08-09
+SKU0019,5900000000133,Calmex Gel 1 pc,Calmex,Gel,Pain Relief,Active,2025-02-20
+SKU0020,5900000000140,FlexiRub Gel 75 ml,FlexiRub,Gel,Pain Relief,Active,2024-01-03
+SKU0021,5900000000147,FlexiRub Gel 50 ml,FlexiRub,Gel,Pain Relief,Discontinued,2025-05-17
+SKU0022,5900000000154,FlexiRub Gel 12 pcs,FlexiRub,Gel,Pain Relief,Active,2023-12-19
+SKU0023,5900000000161,FlexiRub Gel 60 tabs,FlexiRub,Gel,Pain Relief,Active,2024-09-10
+SKU0024,5900000000168,VitaDay Multivitamin 50 ml,VitaDay,Multivitamin,Vitamins,Active,2023-05-08
+SKU0025,5900000000175,VitaDay Multivitamin 30 tabs,VitaDay,Multivitamin,Vitamins,Active,2024-01-23
+SKU0026,5900000000182,VitaDay Multivitamin 12 pcs,VitaDay,Multivitamin,Vitamins,Active,2023-03-22
+SKU0027,5900000000189,VitaDay Multivitamin 24 pcs,VitaDay,Multivitamin,Vitamins,Active,2024-07-19
+SKU0028,5900000000196,VitaDay Vitamin C 30 tabs,VitaDay,Vitamin C,Vitamins,Active,2023-02-16
+SKU0029,5900000000203,VitaDay Vitamin C 24 pcs,VitaDay,Vitamin C,Vitamins,Active,2024-11-08
+SKU0030,5900000000210,VitaDay Vitamin C 75 ml,VitaDay,Vitamin C,Vitamins,Active,2023-08-22
+SKU0031,5900000000217,VitaDay Vitamin C 50 ml,VitaDay,Vitamin C,Vitamins,Active,2025-03-02
+SKU0032,5900000000042,GumShield Toothpaste 75 ml,GumShield,Toothpaste,Oral Care,Active,2023-04-06
